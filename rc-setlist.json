@@ -1,0 +1,4 @@
+{
+  "payload": "{\"app\":\"rc-setlist\",\"version\":\"1.0.0\",\"date\":\"2026-12-06\",\"notes\":{\"pt\":\"Primeira versão do RC Setlist.\",\"en\":\"First release of RC Setlist.\"},\"files\":{\"win32-x64\":{\"url\":\"https://github.com/ntworm/app-updates/releases/download/rc-setlist-v1.0.0/RC-Setlist-Setup-1.0.0.exe\",\"sha256\":\"18fa30c6121afdd49a22922c60903444708bbe45e471e9bc6fcb1df81a558d2c\",\"size\":122054337,\"kind\":\"nsis\"}}}",
+  "sig": "XhlLLTNzA0KEwy87BPyw5tI90PWgxdmmEGfiG56mYh5etxxTldOXfkwFRAzfJwHyPEqm7xwLHWlwfo9/n6OMBw=="
+}
