@@ -1,4 +1,4 @@
 {
-  "payload": "{\"app\":\"rc-setlist\",\"version\":\"1.0.0\",\"date\":\"2026-12-17\",\"notes\":{\"pt\":\"Primeira versão do RC Setlist.\",\"en\":\"First release of RC Setlist.\"},\"files\":{\"win32-x64\":{\"url\":\"https://github.com/ntworm/app-updates/releases/download/rc-setlist-v1.0.0/RC-Setlist-Setup-1.0.0.exe\",\"sha256\":\"f9f0f7c5d932cab8a09aac938c9ce2fc25032dee4169c47e7989b4b8e093e87a\",\"size\":122075960,\"kind\":\"nsis\"}}}",
-  "sig": "9ORI9kPtu8J/knsUgn/zVuBV314Tn6a61M5SM6du4Y2o6oQD+k0K3HWTXO+VfRYrrXbSzD+grhEn9itmstMeCQ=="
+  "payload": "{\"app\":\"rc-setlist\",\"version\":\"1.0.0\",\"date\":\"2026-12-17\",\"notes\":{\"pt\":\"Primeira versão do RC Setlist.\",\"en\":\"First release of RC Setlist.\"},\"files\":{\"win32-x64\":{\"url\":\"https://github.com/ntworm/app-updates/releases/download/rc-setlist-v1.0.0/RC-Setlist-Setup-1.0.0.exe\",\"sha256\":\"64f98ab561946a15bafcc0b0dbd51ddb0e7d55c1f924221ba2047559e7b76085\",\"size\":122075939,\"kind\":\"nsis\"}}}",
+  "sig": "XZkRiYLa2cZP5AyZJeURFWIW8pHR81my7/0J7EUqOezCsbl74PYpelAYcPJvIbbVD0N1JpFVCCMlJzgJ76bWDg=="
 }
