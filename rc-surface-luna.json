@@ -1,0 +1,4 @@
+{
+  "payload": "{\"app\":\"rc-surface-luna\",\"version\":\"1.0.0\",\"date\":\"2026-12-18\",\"notes\":{\"pt\":\"Primeira versao do RC Surface para LUNA.\",\"en\":\"First release of RC Surface for LUNA.\"},\"files\":{\"luna-addon\":{\"sha256\":\"4a27e96686e75b5ff93b7942e62a077b86742ed027d78550a848b5f69456fd14\",\"size\":748179,\"kind\":\"lunaaddon\",\"note\":\"notice only: LUNA installs the add-on, download from the Gumroad library\"}}}",
+  "sig": "7/H0e2xxt9jRQYYQjcZigLKyQrSfsuMP0flhCpgfPxK5iEptRaROP2cE0QPVy3JBi51GFI449D2zEnfyhsMWAQ=="
+}
