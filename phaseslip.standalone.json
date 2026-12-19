@@ -1,0 +1,4 @@
+{
+  "payload": "{\"app\":\"phaseslip.standalone\",\"version\":\"1.0.2\",\"date\":\"2026-12-18\",\"notes\":{\"pt\":\"Relato de falha opt-in (pergunta uma vez), correções do relato e atualizador.\",\"en\":\"Opt-in failure reports (asked once), report fixes and the update check.\"},\"files\":{\"win32-x64\":{\"url\":\"https://github.com/ntworm/app-updates/releases/download/phaseslip.standalone-v1.0.2/PhaseSlip-Standalone-1.0.2-setup.exe\",\"sha256\":\"896e0e68920be105b872bf4eed40296ccab54af6e9663e65f6142ca826ebd827\",\"size\":133616031,\"kind\":\"nsis\"}}}",
+  "sig": "Q8ianpMRnFwuvmrruBOCYwWcCnPmTc7t7T1RB706fTJk0BcyHXZVxiJ8jOpKZueQyVCEip7JvcOAhQa8E6evBQ=="
+}

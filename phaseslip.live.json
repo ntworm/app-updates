@@ -1,0 +1,4 @@
+{
+  "payload": "{\"app\":\"phaseslip.live\",\"version\":\"1.0.2\",\"date\":\"2026-12-18\",\"notes\":{\"pt\":\"Relato de falha opt-in (pergunta uma vez), correções do relato e atualizador.\",\"en\":\"Opt-in failure reports (asked once), report fixes and the update check.\"},\"files\":{\"win32-x64\":{\"url\":\"https://github.com/ntworm/app-updates/releases/download/phaseslip.live-v1.0.2/PhaseSlip-Live-1.0.2.zip\",\"sha256\":\"4cebc32f499dd83521d70aee3e8fa3131444638c04caf1eb9177900450c01cd1\",\"size\":1241433,\"kind\":\"zip-ps1\"}}}",
+  "sig": "U08MwSjNWj8OwOw0OBMHW36pj4XQiC9Q9iuRLrSx5eU6D9xrZAO0G84rmSM5hsgDmDBEPUy0J0PU8EoiL4WADA=="
+}
