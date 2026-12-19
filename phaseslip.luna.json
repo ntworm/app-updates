@@ -1,3 +1,4 @@
 {
-  "payload": "{\"app\":\"phaseslip.luna\",\"version\":\"1.0.2\",\"notes\":{\"pt\":\"Relato de falha opt-in e correcoes.\",\"en\":\"Opt-in failure reports and fixes.\"}}"
+  "payload": "{\"app\":\"phaseslip.luna\",\"version\":\"1.0.2\",\"notes\":{\"pt\":\"Relato de falha opt-in e correcoes.\",\"en\":\"Opt-in failure reports and fixes.\"}}",
+  "sig": "bsbkalHaWgS6abx0oEo4vzmg+w5633H78J/CIiwufiPlBPgBZh2t3+cIK+rOQKmd3/lQgpxeKJsrywFlNFapCw=="
 }
