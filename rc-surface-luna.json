@@ -1,4 +1,4 @@
 {
-  "payload": "{\"app\":\"rc-surface-luna\",\"version\":\"1.0.2\",\"date\":\"2026-12-24\",\"notes\":{\"pt\":\"O loop marcado volta depois de todo take de duas faixas, um take que o LUNA lista tarde chega em TAKES, e a lista de TAKES ficou mais leve.\",\"en\":\"Your loop marks come back after every two-track take, a take that LUNA lists late reaches TAKES, and the TAKES list is lighter.\"}}",
-  "sig": "LawmYviTMBGihDYoHwBdtloJd5PZ61XKeF5nkZMTqEkxRZH0iPHAmU1TIQ0Zj02sTJurT6+FETruj+fahDwrAQ=="
+  "payload": "{\"app\":\"rc-surface-luna\",\"version\":\"1.0.3\",\"date\":\"2026-12-24\",\"notes\":{\"pt\":\"O REC de duas ou mais faixas não é mais recusado nem para antes da hora, principalmente com o computador ocupado, e um STOP não perde mais um take que o LUNA lista tarde.\",\"en\":\"REC with two or more tracks is no longer refused or stopped early, mostly with the computer busy, and a STOP no longer loses a take that LUNA lists late.\"}}",
+  "sig": "Yq9Ng1qx2NgDvi2pWd61xvwoV+lsdPmQI9Cm0L7GizvXgv8Q1+yJEcoh4MiwojVnq5SeECeChjfCuYp6E6FWBQ=="
 }
