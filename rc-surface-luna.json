@@ -1,4 +1,4 @@
 {
-  "payload": "{\"app\":\"rc-surface-luna\",\"version\":\"1.0.1\",\"date\":\"2026-12-24\",\"notes\":{\"pt\":\"MAP lista plug-ins inseridos com o add-on aberto, os takes não se perdem quando o LUNA trava e o celular reconecta em até 4 segundos. Baixe na biblioteca do Gumroad.\",\"en\":\"MAP lists plug-ins inserted while the add-on is open, takes are kept when LUNA stalls and the phone reconnects within 4 seconds. Download it from your Gumroad library.\"}}",
-  "sig": "f1+j7stCg7kiMzdVltfJbYxM1sJoO/B5DhLm/0rotNqrkEkgQx3LxEmEXSjSPA9vZxHXd3CRdUk7XHyuWhMIBg=="
+  "payload": "{\"app\":\"rc-surface-luna\",\"version\":\"1.0.2\",\"date\":\"2026-12-24\",\"notes\":{\"pt\":\"O loop marcado volta depois de todo take de duas faixas, um take que o LUNA lista tarde chega em TAKES, e a lista de TAKES ficou mais leve.\",\"en\":\"Your loop marks come back after every two-track take, a take that LUNA lists late reaches TAKES, and the TAKES list is lighter.\"}}",
+  "sig": "LawmYviTMBGihDYoHwBdtloJd5PZ61XKeF5nkZMTqEkxRZH0iPHAmU1TIQ0Zj02sTJurT6+FETruj+fahDwrAQ=="
 }
