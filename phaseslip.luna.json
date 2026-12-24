@@ -1,4 +1,4 @@
 {
-  "payload": "{\"app\":\"phaseslip.luna\",\"version\":\"1.0.4\",\"date\":\"2026-12-24\",\"notes\":{\"pt\":\"Uma compra agora vale para as três edições. Atraso contínuo e correção de fase no grave em clips de até 15 minutos, quando a soma medida melhora.\",\"en\":\"One purchase now covers the three editions. Continuous delay and low-end phase correction on clips of up to 15 minutes, when the measured sum improves.\"}}",
-  "sig": "EMzBt7Ag8tQs0O/4XU56OiSEoa4rIVNfRSCpBsf5cJVmEIXPaaWvRdGvThxLmuzl03oiI7plbTu78pYL10BACg=="
+  "payload": "{\"app\":\"phaseslip.luna\",\"version\":\"1.0.5\",\"date\":\"2026-12-24\",\"notes\":{\"pt\":\"Uma página só na loja: uma compra e um teste grátis, com uma chave para as três edições. As chaves que você já tem continuam valendo.\",\"en\":\"One store page: one purchase and one free trial, with one key for the three editions. Keys you already have keep working.\"}}",
+  "sig": "BDPvCzeQCB9mChX9aTA2r9Mdf6nLCHfrCEDyTMthegQVDVRF3/14IBOF+mOvKER2Lq6p6rcwaux3wSQRnsFEBA=="
 }
