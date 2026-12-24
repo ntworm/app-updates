@@ -1,4 +1,4 @@
 {
-  "payload": "{\"app\":\"rc-surface-luna\",\"version\":\"1.0.0\",\"date\":\"2026-12-18\",\"notes\":{\"pt\":\"Primeira versao do RC Surface para LUNA.\",\"en\":\"First release of RC Surface for LUNA.\"},\"files\":{\"luna-addon\":{\"sha256\":\"4a27e96686e75b5ff93b7942e62a077b86742ed027d78550a848b5f69456fd14\",\"size\":748179,\"kind\":\"lunaaddon\",\"note\":\"notice only: LUNA installs the add-on, download from the Gumroad library\"}}}",
-  "sig": "7/H0e2xxt9jRQYYQjcZigLKyQrSfsuMP0flhCpgfPxK5iEptRaROP2cE0QPVy3JBi51GFI449D2zEnfyhsMWAQ=="
+  "payload": "{\"app\":\"rc-surface-luna\",\"version\":\"1.0.1\",\"date\":\"2026-12-24\",\"notes\":{\"pt\":\"MAP lista plug-ins inseridos com o add-on aberto, os takes não se perdem quando o LUNA trava e o celular reconecta em até 4 segundos. Baixe na biblioteca do Gumroad.\",\"en\":\"MAP lists plug-ins inserted while the add-on is open, takes are kept when LUNA stalls and the phone reconnects within 4 seconds. Download it from your Gumroad library.\"}}",
+  "sig": "f1+j7stCg7kiMzdVltfJbYxM1sJoO/B5DhLm/0rotNqrkEkgQx3LxEmEXSjSPA9vZxHXd3CRdUk7XHyuWhMIBg=="
 }
