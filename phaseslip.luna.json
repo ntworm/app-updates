@@ -1,4 +1,4 @@
 {
-  "payload": "{\"app\":\"phaseslip.luna\",\"version\":\"1.0.5\",\"date\":\"2026-12-24\",\"notes\":{\"pt\":\"Uma página só na loja: uma compra e um teste grátis, com uma chave para as três edições. As chaves que você já tem continuam valendo.\",\"en\":\"One store page: one purchase and one free trial, with one key for the three editions. Keys you already have keep working.\"}}",
-  "sig": "BDPvCzeQCB9mChX9aTA2r9Mdf6nLCHfrCEDyTMthegQVDVRF3/14IBOF+mOvKER2Lq6p6rcwaux3wSQRnsFEBA=="
+  "payload": "{\"app\":\"phaseslip.luna\",\"version\":\"1.0.6\",\"date\":\"2026-12-24\",\"notes\":{\"pt\":\"A correção acompanha quem se move durante a gravação, como um ator que se afasta do boom.\",\"en\":\"The correction follows a source that moves during the take, such as an actor walking away from the boom.\"}}",
+  "sig": "cYzE/VO0e/Fn8kqKcppPnxrkpUOzujXpbvCHV+1byjen0pzjEpNqwy9xB+AR0e7peEAeBkAbf8Akx8UrShJFAg=="
 }
