@@ -1,4 +1,4 @@
 {
-  "payload": "{\"app\":\"phaseslip.luna\",\"version\":\"1.0.2\",\"notes\":{\"pt\":\"Relato de falha opt-in e correcoes.\",\"en\":\"Opt-in failure reports and fixes.\"}}",
-  "sig": "bsbkalHaWgS6abx0oEo4vzmg+w5633H78J/CIiwufiPlBPgBZh2t3+cIK+rOQKmd3/lQgpxeKJsrywFlNFapCw=="
+  "payload": "{\"app\":\"phaseslip.luna\",\"version\":\"1.0.4\",\"date\":\"2026-12-24\",\"notes\":{\"pt\":\"Uma compra agora vale para as três edições. Atraso contínuo e correção de fase no grave em clips de até 15 minutos, quando a soma medida melhora.\",\"en\":\"One purchase now covers the three editions. Continuous delay and low-end phase correction on clips of up to 15 minutes, when the measured sum improves.\"}}",
+  "sig": "EMzBt7Ag8tQs0O/4XU56OiSEoa4rIVNfRSCpBsf5cJVmEIXPaaWvRdGvThxLmuzl03oiI7plbTu78pYL10BACg=="
 }
