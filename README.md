@@ -8,6 +8,10 @@ signed update manifests and the installers they point to. There is no source cod
 | App | Manifest | Installer |
 |---|---|---|
 | RC Setlist | [`rc-setlist.json`](rc-setlist.json) | [Releases](../../releases) |
+| PhaseSlip Standalone | [`phaseslip.standalone.json`](phaseslip.standalone.json) | [Releases](../../releases) |
+| PhaseSlip for Ableton Live | [`phaseslip.live.json`](phaseslip.live.json) | [Releases](../../releases) |
+| PhaseSlip for LUNA | [`phaseslip.luna.json`](phaseslip.luna.json) | [Releases](../../releases) |
+| RC Surface for LUNA | [`rc-surface-luna.json`](rc-surface-luna.json) | [Releases](../../releases) |
 
 ## What you need to do
 
@@ -32,7 +36,7 @@ manifest, and the apps stop offering it within minutes.
 ## Privacy
 
 Checking for an update sends the app name and its version to the update service and
-nothing else. The apps need an active licence or trial to run and to update.
+nothing else. The apps need an active license or trial to run and to update.
 
 ## Layout
 
